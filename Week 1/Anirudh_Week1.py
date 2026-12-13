@@ -13,7 +13,7 @@ def is_solved(state):
       return False
   centres = [state[i] for i in [4, 13, 22, 31, 40, 49]]
 
-  if len(state) !=6:
+  if len(set(centres)) !=6:
       return False
 
   for i in range(0, 54, 9):
